@@ -37,7 +37,7 @@ def validate_input(user_input: str)-> str:
         ('user', user_input)
     ]
 
-    response = model.invoke(messages)
+    response = model.invoke(messages) # TODO: Añadir manejo de errores desde la API (clave API inválida, errores de respuesta)
     logger.info(response['raw'].usage_metadata)
     return response
 

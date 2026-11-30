@@ -14,6 +14,7 @@ class QueryGenerator(BaseModel):
 
 
 def generate_mc_query(user_input: str)-> list[str]:
+    # TODO: Los parámetros y la sintaxis de media cloud deberían ser explícitos y descriptivos para no tener que usar un LLM como este de creación de queries. 
     model=ChatGroq(
         model="openai/gpt-oss-20b",
         temperature=0.5,
@@ -24,7 +25,7 @@ def generate_mc_query(user_input: str)-> list[str]:
     )
     model=model.with_structured_output(QueryGenerator, include_raw=True)
 
-    logger.info(f"Query generator: Mensaje del usuario {user_input}")
+    #logger.info(f"Query generator: Mensaje del usuario {user_input}")
 
     messages = [
         ('system', ' Eres un agente especializado en crear querys a partir de una petición humana de lenguaje natural, para Media Cloud.'
@@ -49,7 +50,7 @@ def generate_mc_query(user_input: str)-> list[str]:
         ('user', user_input)
     ]
 
-    response = model.invoke(messages)
+    response = model.invoke(messages) # TODO: Añadir manejo de errores desde la API (clave API inválida, errores de respuesta)
     logger.info(response['raw'].usage_metadata)
     return response
 

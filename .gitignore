@@ -4,3 +4,4 @@ __pycache__/
 *pyc
 deprecated/
 .pytest_cache/
+workflow.md
