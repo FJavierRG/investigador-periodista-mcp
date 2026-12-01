@@ -1,0 +1,240 @@
+[
+  {
+    "afirmacion": "La circulación de alta velocidad entre Madrid y Andalucía continúa suspendida un mes después del accidente ferroviario de Urda.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "La reapertura de la línea de alta velocidad Madrid-Andalucía durante el puente de diciembre es poco probable.",
+    "fuente": "Ouigo",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "probable",
+    "entidades": ["Ouigo"]
+  },
+  {
+    "afirmacion": "La jueza encargada del caso del accidente ferroviario de Urda ha prorrogado el secreto de sumario hasta el 28 de diciembre de 2026.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Jueza encargada del caso"]
+  },
+  {
+    "afirmacion": "El 28 de noviembre de 2026 se cumple un mes del accidente ferroviario de Urda.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "En el accidente ferroviario de Urda murieron 69 personas.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "En el accidente ferroviario de Urda resultaron heridas más de 150 personas.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El accidente ferroviario de Urda consistió en una colisión por alcance entre un tren AVE de Renfe y un tren de Iryo.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Renfe", "Iryo"]
+  },
+  {
+    "afirmacion": "El accidente ferroviario de Urda ocurrió en la línea de alta velocidad Madrid-Sevilla.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El accidente ferroviario de Urda provocó la dimisión del ministro de Transportes, Óscar Puente.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Óscar Puente", "Ministerio de Transportes"]
+  },
+  {
+    "afirmacion": "El accidente ferroviario de Urda provocó la dimisión del presidente de Adif, Luis Pedro Marco de la Peña.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Luis Pedro Marco de la Peña", "Adif"]
+  },
+  {
+    "afirmacion": "La investigación técnica del accidente ferroviario de Urda continúa abierta un mes después del siniestro.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "La investigación judicial del accidente ferroviario de Urda continúa abierta un mes después del siniestro.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "La investigación del accidente ferroviario de Urda se centra en el fallo del sistema de seguridad LZB y en las decisiones posteriores del centro de control de Adif en Atocha.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Adif"]
+  },
+  {
+    "afirmacion": "Un problema de comunicación entre los equipos informáticos de la estación de Urda provocó la caída del sistema de seguridad LZB.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "La caída del sistema de seguridad LZB afectó a un tramo de 63 kilómetros de la línea de alta velocidad Madrid-Sevilla.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El sistema de seguridad LZB permite supervisar la circulación ferroviaria.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El sistema de seguridad LZB permite actuar automáticamente sobre la velocidad de los trenes.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "Tras la avería del sistema LZB en Urda, la circulación ferroviaria pasó a gestionarse mediante un sistema de seguridad alternativo.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "Durante 2026 se registraron 170 incidencias del mismo tipo que la avería del sistema de seguridad LZB en Urda.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El número de incidencias del mismo tipo que la avería del LZB en Urda registradas durante 2026 está en línea con la media europea.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El problema de comunicación informática relacionado con la caída del sistema LZB en Urda afectó a tres ordenadores.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "El centro de control de Adif en Atocha ordenó al maquinista del AVE de Renfe reanudar la marcha con normalidad mientras el tren de Iryo permanecía detenido más adelante.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Adif", "Renfe", "Iryo"]
+  },
+  {
+    "afirmacion": "La decisión del centro de control de Adif de ordenar la reanudación de la marcha del AVE de Renfe antes del accidente de Urda es inexplicable.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": ["Adif", "Renfe"]
+  },
+  {
+    "afirmacion": "Es necesario analizar los procedimientos de seguridad relacionados con el accidente ferroviario de Urda.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "Es necesario analizar la formación de los trabajadores del centro de control de Adif en relación con el accidente ferroviario de Urda.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": ["Adif", "Trabajadores del centro de control de Adif"]
+  },
+  {
+    "afirmacion": "Es necesario analizar los mecanismos de supervisión de las decisiones de los trabajadores del centro de control de Adif en relación con el accidente ferroviario de Urda.",
+    "fuente": "Óscar Puente",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": ["Adif", "Trabajadores del centro de control de Adif"]
+  },
+  {
+    "afirmacion": "La falta de tensión eléctrica recogida en la primera ficha del accidente ferroviario de Urda fue una consecuencia de la colisión y no se produjo antes de ella.",
+    "fuente": "Ministerio de Transportes",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "La ocupación de una segunda vía recogida en la primera ficha del accidente ferroviario de Urda fue una consecuencia de la colisión y no se produjo antes de ella.",
+    "fuente": "Ministerio de Transportes",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "Las comunicaciones entre los maquinistas y el centro de control durante los hechos relacionados con el accidente ferroviario de Urda se desarrollaron sin problemas.",
+    "fuente": "Ministerio de Transportes",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": ["Maquinistas", "Adif"]
+  },
+  {
+    "afirmacion": "El tren de Iryo accidentado en Urda había superado una revisión integral dos días antes del siniestro.",
+    "fuente": "Fuentes de Iryo",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": ["Iryo"]
+  },
+  {
+    "afirmacion": "Los sistemas de señalización del tren de Iryo accidentado en Urda fueron comprobados durante la revisión integral realizada dos días antes del siniestro.",
+    "fuente": "Fuentes de Iryo",
+    "tipo_atribucion": "externa_identificada",
+    "certeza": "cierta",
+    "entidades": ["Iryo"]
+  },
+  {
+    "afirmacion": "Un mes después del accidente ferroviario de Urda sigue sin esclarecerse el origen de la avería del sistema de seguridad LZB.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  },
+  {
+    "afirmacion": "Un mes después del accidente ferroviario de Urda siguen sin esclarecerse las circunstancias en las que se autorizó al AVE de Renfe a reanudar la marcha.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": ["Renfe"]
+  },
+  {
+    "afirmacion": "Un mes después del accidente ferroviario de Urda se desconoce si los protocolos de seguridad se aplicaron correctamente.",
+    "fuente": "20minutos",
+    "tipo_atribucion": "propia",
+    "certeza": "cierta",
+    "entidades": []
+  }
+]

@@ -105,7 +105,7 @@ class MediaCloudClient:
 
         logger.info("Todas las paginas han sido procesadas")
         if not pages:
-            logger.warning(f"No se encontraron resultados para la búsqueda: {query} Para el periodo de {self.start_date} hasta {self.end_date}")
+            logger.warning(f"No se encontraron resultados para la búsqueda: {query} Para el periodo de {start_date} hasta {end_date}")
             return []
         
         fin = time.perf_counter()
