@@ -9,7 +9,7 @@ def web_search(news: list[dict]) -> list[dict]:
     for noticia in news:
         logger.info(f"Realizando búsqueda web para la URL: {noticia['url']}")
         html = trafilatura.fetch_url(noticia['url'])
-        text = trafilatura.extract(html)
+        text = trafilatura.extract(html, favor_recall=True, include_comments=False, deduplicate=True)
         if text is None:
             logger.warning(f"No se pudo extraer contenido de la URL: {noticia['url']}")
         noticia['contenido'] = text

@@ -12,6 +12,7 @@ import logging
 from pydantic import BaseModel, Field
 from typing import Literal
 from schemas.news_extraction import Extraccion
+from src.investigador.adapters.llm_factory import create_model
 
 
 load_dotenv()
@@ -19,16 +20,8 @@ GROQ_API_KEY= os.getenv("GROQ_API_KEY")
 logger = logging.getLogger(__name__)
 
 
-def map_information(noticia: str)-> str:
-    model=ChatGroq(
-        model="openai/gpt-oss-20b",
-        temperature=0,
-        max_tokens=None,
-        reasoning_effort="low",  # con el esfuerzo por defecto (medium) Groq devolvía json_validate_failed con failed_generation vacío
-        reasoning_format="parsed",
-        timeout=None,
-        max_retries=2,
-    )
+def map_information(noticia: dict)-> dict:
+    model=create_model()
     model=model.with_structured_output(Extraccion, method="json_schema", include_raw=True)
 
     messages = [
@@ -43,7 +36,7 @@ El objetivo es registrar qué se dice, quién lo dice y con qué grado de certez
 - Incluye tanto afirmaciones factuales como opiniones, valoraciones, hipótesis y predicciones.
 - Elimina duplicidades semánticas de una misma fuente, pero conserva las afirmaciones coincidentes de fuentes distintas.
 - No introduzcas información ni inferencias ajenas al texto."""),
-        ('user', noticia)
+        ('user', noticia['contenido'])
     ]
 
     response = model.invoke(messages) # TODO: Añadir manejo de errores desde la API (clave API inválida, errores de respuesta)

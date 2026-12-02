@@ -5,6 +5,7 @@ from pydantic import BaseModel
 from typing import Literal
 from rich import print
 import logging
+from src.investigador.adapters.llm_factory import create_model
 
 load_dotenv()
 GROQ_API_KEY= os.getenv("GROQ_API_KEY")
@@ -14,18 +15,11 @@ class InputSystemValidator(BaseModel):
     input_validation: Literal['Accepted', 'Rejected']
 
 
-def validate_input(user_input: str)-> str:
-    model=ChatGroq(
-        model="openai/gpt-oss-20b",
-        temperature=0,
-        max_tokens=None,
-        reasoning_format="parsed",
-        timeout=None,
-        max_retries=2,
-    )
+def validate_user_request(user_input: str)-> str:
+    model = create_model()
     model=model.with_structured_output(InputSystemValidator, include_raw=True)
 
-    logger.info(f"input_validator: Mensaje del usuario {user_input}")
+    logger.info("Analizando mensaje del usuario")
 
     messages = [
         ('system','Determina si la entrada del usuario contiene una afirmación objetiva, suficientemente delimitada'
@@ -42,7 +36,7 @@ def validate_input(user_input: str)-> str:
     return response
 
 if __name__ == "__main__":
-    validacion = validate_input("La tierra es plana")
+    validacion = validate_user_input(input("La tierra es plana"))
     print(validacion['parsed'].input_validation)
     print(validacion)
     print("Analisis de la peticion\n")

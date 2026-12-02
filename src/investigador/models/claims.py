@@ -34,6 +34,6 @@ class Informacion(BaseModel):
         description="Personas, organizaciones o colectivos a los que hace referencia la afirmación."
     )
 
-class Extraccion(BaseModel):
-    """Conjunto de informaciones de una noticia"""
+class Noticia(BaseModel):
+    """Conjunto de informaciones"""
     informaciones: list[Informacion] = Field (description="Afirmaciones extraídas del artículo")

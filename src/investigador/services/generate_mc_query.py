@@ -4,6 +4,7 @@ import os
 from pydantic import BaseModel
 from rich import print
 import logging
+from src.investigador.adapters.llm_factory import create_model
 
 load_dotenv()
 GROQ_API_KEY= os.getenv("GROQ_API_KEY")
@@ -14,15 +15,8 @@ class QueryGenerator(BaseModel):
 
 
 def generate_mc_query(user_input: str)-> list[str]:
-    # TODO: Los parámetros y la sintaxis de media cloud deberían ser explícitos y descriptivos para no tener que usar un LLM como este de creación de queries. 
-    model=ChatGroq(
-        model="openai/gpt-oss-20b",
-        temperature=0.5,
-        max_tokens=None,
-        reasoning_format="parsed",
-        timeout=None,
-        max_retries=2,
-    )
+    # TODO: Los parámetros y la sintaxis de media cloud deberían ser explícitos y descriptivos para no tener que usar un LLM como este de creación de queries y se use una Tool en su lugar
+    model=create_model()
     model=model.with_structured_output(QueryGenerator, include_raw=True)
 
     #logger.info(f"Query generator: Mensaje del usuario {user_input}")
