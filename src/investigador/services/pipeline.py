@@ -11,7 +11,7 @@ from src.investigador.services.news_analysis import InfoCartography
 import pickle
 from rich import print
 from src.investigador.interfaces.cli import cli_user_input
-
+from src.investigador.services.create_corpus import create_corpus
 """
 Archivo de pegamento temporal para probar la integración de las funciones. 
 Se sustituirá por un sistema de grafos.
@@ -21,7 +21,7 @@ def main():
     logger = logging.getLogger(__name__)
 
     logger.info("iniciando")
-    using_mock_news = False # Se han procesado 25 noticias y extraído a ejemplo_news_complete.pkl 
+    using_mock_news = True # Se han procesado 25 noticias y extraído a ejemplo_news_complete.pkl 
 
     if not using_mock_news: # Se evita repetir para desarrollo: validación de petición, creación de query para MC, extracción de noticias con MC, búsqueda web
         busqueda = cli_user_input()
@@ -35,26 +35,19 @@ def main():
         query = generate_mc_query(busqueda)
         parsed_querys = query['parsed'].querys
         logger.info(f"Querys generadas: {parsed_querys}")
-        mediacloud_client = MediaCloudClient()
-        logger.info("MC cliente creado")
-
-        news = mediacloud_client.get_news(parsed_querys, start_date = "2026-10-01", end_date= "2026-11-01", max_stories=25) # Fechas fijas para dev
-        logger.info("busqueda realizada")
-        if len(news) == 0:
-            # Preparar un return en condiciones si no hay noticias
-            return print("No se han encontrado noticias para la búsqueda especificada.")
-        news_complete = web_search(news) # List[dict] con campos: contenido, date, id, medio, title, url
-        logger.info(f"Se han encontrado {len(news_complete)} noticias con información comprobable")
-        # Respuesta guardada para mock en ejemplo_news_complete.pkl
-
+        corpus = create_corpus(parsed_querys)
+        if len(corpus) == 0:
+            return
+        logger.info(f"Se han encontrado {len(corpus)} noticias con información comprobable")
         return
 
+    # Mock de corpus para desarrollo
     with open("ejemplo_news_complete.pkl", mode="rb") as f:
-        news_complete = pickle.load(f) # List[dict] con campos: contenido, date, id, medio, title, url
-    logger.info("Se han cargado los datos de news_complete de mock")
+        corpus = pickle.load(f) # List[dict] con campos: contenido, date, id, medio, title, url
+    logger.info("Se han cargado los datos de corpus de mock")
 
     cartographer = InfoCartography()
-    news_with_analysis = cartographer.news_analysis(news_complete)
+    enriched_news = cartographer.news_enrichment(corpus)
 
 if __name__ == "__main__":
     main()

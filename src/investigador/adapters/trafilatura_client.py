@@ -3,6 +3,7 @@ import logging
 
 logger = logging.getLogger(__name__)
 
+
 def web_search(news: list[dict]) -> list[dict]:
     # TODO: Exponential backoff
     
