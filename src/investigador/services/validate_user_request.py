@@ -35,7 +35,7 @@ def validate_user_request(user_input: str)-> str:
     return response
 
 if __name__ == "__main__":
-    validacion = validate_user_input(input("La tierra es plana"))
+    validacion = validate_user_request(input("La tierra es plana"))
     print(validacion['parsed'].input_validation)
     print(validacion)
     print("Analisis de la peticion\n")
