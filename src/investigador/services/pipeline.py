@@ -1,30 +1,31 @@
 """
 Pipeline de la aplicación. Ir arreglando imports poco a poco.
 """
-from src.investigador.adapters.trafilatura_client import web_search
-from src.investigador.adapters.media_cloud_client import MediaCloudClient
-from src.investigador.adapters.info_extractor import InfoExtractor
 import logging
-from src.investigador.services.validate_user_request import validate_user_request
-from src.investigador.services.generate_mc_query import generate_mc_query
-from src.investigador.services.news_analysis import InfoCartography
+from investigador.services.validate_user_request import validate_user_request
+from investigador.services.generate_mc_query import generate_mc_query
+from investigador.services.news_enrichment import NewsEnricher
 import pickle
 from rich import print
-from src.investigador.interfaces.cli import cli_user_input
-from src.investigador.services.create_corpus import create_corpus
+from investigador.services.create_corpus import create_corpus
+import json # DEBUG
 """
 Archivo de pegamento temporal para probar la integración de las funciones. 
 Se sustituirá por un sistema de grafos.
 """
-def main():
+def pipeline(user_input: str):
     logging.basicConfig(level=logging.INFO)
     logger = logging.getLogger(__name__)
 
     logger.info("iniciando")
-    using_mock_news = True # Se han procesado 25 noticias y extraído a ejemplo_news_complete.pkl 
+    mock_news = True # Se han procesado 25 noticias
+    mock_corpus = True # Las 25 noticias con el contenido incluído
+    mock_enrichment = True # Aprox 20 corpus enriquecidos
 
-    if not using_mock_news: # Se evita repetir para desarrollo: validación de petición, creación de query para MC, extracción de noticias con MC, búsqueda web
-        busqueda = cli_user_input()
+    # TODO: Atención, el mockeo está en el pipeline por defecto. Invertir llegado el momento.
+
+    if not mock_news: # Se evita repetir para desarrollo: validación de petición, creación de query para MC, extracción de noticias con MC, búsqueda web
+        busqueda = user_input
         validation_input = validate_user_request(busqueda)
 
         if validation_input['parsed'].input_validation == 'Rejected':
@@ -35,19 +36,24 @@ def main():
         query = generate_mc_query(busqueda)
         parsed_querys = query['parsed'].querys
         logger.info(f"Querys generadas: {parsed_querys}")
+
+    if not mock_corpus:
         corpus = create_corpus(parsed_querys)
         if len(corpus) == 0:
             return
-        logger.info(f"Se han encontrado {len(corpus)} noticias con información comprobable")
-        return
-
+        
     # Mock de corpus para desarrollo
-    with open("ejemplo_news_complete.pkl", mode="rb") as f:
+    with open("/Users/fjrg/Developer/investigador-mcp/data/ejemplo_news_complete.pkl", mode="rb") as f:
         corpus = pickle.load(f) # List[dict] con campos: contenido, date, id, medio, title, url
     logger.info("Se han cargado los datos de corpus de mock")
 
-    cartographer = InfoCartography()
-    enriched_news = cartographer.news_enrichment(corpus)
+    if not mock_enrichment:
+        enricher = NewsEnricher()
+        enriched_news = enricher.news_enrichment(corpus)
+    with open("/Users/fjrg/Developer/investigador-mcp/data/mock_cartography.json", mode="rb") as f:
+        enriched_news = json.load(f)
 
-if __name__ == "__main__":
-    main()
+    print(enriched_news[0])
+
+    return
+

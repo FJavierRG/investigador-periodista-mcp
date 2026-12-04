@@ -1,8 +1,8 @@
 """
 Aquí va toda la comunicación con la API de Media Cloud y la API de Trafilatura.
 """
-from src.investigador.adapters.media_cloud_client import MediaCloudClient
-from src.investigador.adapters.trafilatura_client import web_search
+from investigador.adapters.media_cloud_client import MediaCloudClient
+from investigador.adapters.trafilatura_client import web_search
 import logging
 
 logger = logging.getLogger(__name__)

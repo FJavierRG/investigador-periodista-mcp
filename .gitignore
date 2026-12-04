@@ -5,3 +5,6 @@ __pycache__/
 deprecated/
 .pytest_cache/
 workflow.md
+*.egg-info/
+build/
+dist/

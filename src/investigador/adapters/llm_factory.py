@@ -1,6 +1,7 @@
-from langchain_groq import init_chat_model
+from langchain.chat_models import init_chat_model
 
 CONFIG = {
+    "model_provider": "groq",
     "model": "openai/gpt-oss-20b",
     "temperature": 0,
     "max_tokens": None,

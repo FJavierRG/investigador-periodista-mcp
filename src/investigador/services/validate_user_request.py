@@ -1,11 +1,10 @@
-from langchain_groq import ChatGroq
 from dotenv import load_dotenv
 import os
 from pydantic import BaseModel
 from typing import Literal
 from rich import print
 import logging
-from src.investigador.adapters.llm_factory import create_model
+from investigador.adapters.llm_factory import create_model
 
 load_dotenv()
 GROQ_API_KEY= os.getenv("GROQ_API_KEY")
