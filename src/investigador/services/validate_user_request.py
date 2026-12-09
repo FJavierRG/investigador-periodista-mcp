@@ -5,6 +5,7 @@ from typing import Literal
 from rich import print
 import logging
 from investigador.adapters.llm_factory import create_model
+from investigador.prompts.validate_user_request_prompt import system_prompt
 
 load_dotenv()
 GROQ_API_KEY= os.getenv("GROQ_API_KEY")
@@ -21,12 +22,7 @@ def validate_user_request(user_input: str)-> str:
     logger.info("Analizando mensaje del usuario")
 
     messages = [
-        ('system','Determina si la entrada del usuario contiene una afirmación objetiva, suficientemente delimitada'
-        'y susceptible de investigación.Rechaza las preguntas directas, las valoraciones puramente subjetivas y las peticiones' 
-        'que no constituyan afirmaciones.'
-        'Limítate a evaluar la entrada. No investigues la afirmación ni evalúes su veracidad.'
-        'El sistema, posteriormente, modelará todo un proceso de investigación periodística para dar al usuario un informe sobre'
-        'la veracidad, trazabilidad y documentación de su solicitud.'),
+        ('system',system_prompt),
         ('user', user_input)
     ]
 

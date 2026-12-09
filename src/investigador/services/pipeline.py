@@ -21,12 +21,12 @@ def pipeline(user_input: str):
     mock_corpus = True # 25 noticias con el contenido incluído
     mock_enrichment = True # Aprox 20 corpus enriquecidos
 
-    # TODO: Atención, el mockeo está en el pipeline por defecto. Invertir llegado el momento.
+    # TODO: Atención, el mockeo está en el pipeline por defecto. Aislar llegado el momento.
 
     if not mock_corpus:
         busqueda = user_input
+        
         validation_input = validate_user_request(busqueda)
-
         if validation_input['parsed'].input_validation == 'Rejected':
             logger.info("Mensaje de usuario Rejected")
             return

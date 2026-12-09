@@ -50,7 +50,6 @@ def get_connection(db_path: str | Path = ":memory:") -> sqlite3.Connection:
 
 
 def create_tables(conn: sqlite3.Connection) -> None:
-    """Crea las tablas si no existen."""
     conn.executescript(SCHEMA)
     conn.commit()
 
