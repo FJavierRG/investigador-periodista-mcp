@@ -13,8 +13,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda",
-            "Empresa de grúas"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Empresa de grúas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -23,9 +29,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Renfe",
-            "Empresa de grúas"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Empresa de grúas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -34,9 +49,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda",
-            "Empresa de grúas",
-            "Operarios"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Empresa de grúas",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Operarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -45,8 +69,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda",
-            "Empresa de grúas"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Empresa de grúas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -55,7 +85,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -64,7 +97,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Empresa de grúas"
+            {
+              "nombre": "Empresa de grúas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -73,7 +109,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Operarios"
+            {
+              "nombre": "Operarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -82,7 +121,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Operarios"
+            {
+              "nombre": "Operarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -91,8 +133,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda",
-            "Tribunal de Instancia de Orgaz"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Tribunal de Instancia de Orgaz",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -129,7 +177,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -138,8 +189,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda",
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -148,8 +205,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -158,8 +221,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -168,8 +237,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -178,7 +253,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas mortales del accidente de Urda"
+            {
+              "nombre": "Víctimas mortales del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -187,7 +265,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Tribunal Superior de Justicia de Castilla-La Mancha"
+            {
+              "nombre": "Tribunal Superior de Justicia de Castilla-La Mancha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -210,8 +291,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -220,8 +307,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -237,7 +330,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas mortales del accidente de Urda"
+            {
+              "nombre": "Víctimas mortales del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -246,7 +342,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Heridos del accidente de Urda"
+            {
+              "nombre": "Heridos del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -262,7 +361,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas mortales del accidente de Adamuz"
+            {
+              "nombre": "Víctimas mortales del accidente de Adamuz",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -278,8 +380,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Alma Ezcurra",
-            "Partido Popular"
+            {
+              "nombre": "Alma Ezcurra",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -288,7 +396,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Partido Popular"
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -297,9 +408,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Jueza instructora del accidente de Urda",
-            "Alma Ezcurra",
-            "Partido Popular"
+            {
+              "nombre": "Jueza instructora del accidente de Urda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Alma Ezcurra",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -308,7 +428,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -317,8 +440,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Trabajadores ferroviarios",
-            "Medios de comunicación"
+            {
+              "nombre": "Trabajadores ferroviarios",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Medios de comunicación",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -327,8 +456,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Maquinista",
-            "Medios de comunicación"
+            {
+              "nombre": "Maquinista",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Medios de comunicación",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -337,10 +472,22 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Alma Ezcurra",
-            "Trabajadores ferroviarios",
-            "Familiares de las víctimas",
-            "Medios de comunicación"
+            {
+              "nombre": "Alma Ezcurra",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Trabajadores ferroviarios",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Medios de comunicación",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -349,10 +496,22 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Alma Ezcurra",
-            "Maquinista",
-            "Familiares de las víctimas",
-            "Medios de comunicación"
+            {
+              "nombre": "Alma Ezcurra",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Maquinista",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Medios de comunicación",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -379,7 +538,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PSOE"
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -388,9 +550,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PSOE",
-            "Oposición parlamentaria",
-            "Aliados parlamentarios del PSOE"
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Oposición parlamentaria",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Aliados parlamentarios del PSOE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -399,8 +570,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Pedro Sánchez",
-            "Partido Popular"
+            {
+              "nombre": "Pedro Sánchez",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -409,8 +586,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio",
-            "Gobierno de España"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -419,7 +602,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "PNV"
+            {
+              "nombre": "PNV",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -428,7 +614,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "PNV"
+            {
+              "nombre": "PNV",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -437,8 +626,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PNV",
-            "Óscar Puente"
+            {
+              "nombre": "PNV",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -447,8 +642,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Congreso de los Diputados"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Congreso de los Diputados",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -457,9 +658,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Pedro Sánchez",
-            "Óscar Puente",
-            "Ministerio de Transportes"
+            {
+              "nombre": "Pedro Sánchez",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ministerio de Transportes",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -468,8 +678,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Partido Popular",
-            "Óscar Puente"
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -478,8 +694,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Partido Popular",
-            "Pedro Sánchez"
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Pedro Sánchez",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -488,9 +710,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan Bravo",
-            "Partido Popular",
-            "Consejeros autonómicos de Infraestructuras"
+            {
+              "nombre": "Juan Bravo",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Consejeros autonómicos de Infraestructuras",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -499,8 +730,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan Bravo",
-            "Partido Popular"
+            {
+              "nombre": "Juan Bravo",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -509,7 +746,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Juan Bravo"
+            {
+              "nombre": "Juan Bravo",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -518,8 +758,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Carmen Fúnez",
-            "Partido Popular"
+            {
+              "nombre": "Carmen Fúnez",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -528,8 +774,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Carmen Fúnez",
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Carmen Fúnez",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -538,8 +790,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Francisco Cerro",
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Francisco Cerro",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -548,8 +806,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Partido Popular",
-            "Pasajeros ferroviarios"
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Pasajeros ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -558,8 +822,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PSOE",
-            "Aliados parlamentarios del PSOE"
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Aliados parlamentarios del PSOE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -568,8 +838,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PSOE",
-            "Aliados parlamentarios del PSOE"
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Aliados parlamentarios del PSOE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -578,7 +854,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -587,7 +866,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Bloque Nacionalista Galego"
+            {
+              "nombre": "Bloque Nacionalista Galego",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -596,7 +878,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -605,7 +890,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Bloque Nacionalista Galego"
+            {
+              "nombre": "Bloque Nacionalista Galego",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -614,8 +902,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio",
-            "Trabajadores ferroviarios"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Trabajadores ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -624,8 +918,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Bloque Nacionalista Galego",
-            "Trabajadores ferroviarios"
+            {
+              "nombre": "Bloque Nacionalista Galego",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Trabajadores ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -634,8 +934,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio",
-            "Operadores ferroviarios privados"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Operadores ferroviarios privados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -644,8 +950,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Bloque Nacionalista Galego",
-            "Operadores ferroviarios privados"
+            {
+              "nombre": "Bloque Nacionalista Galego",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Operadores ferroviarios privados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -654,9 +966,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Partido Popular",
-            "PSOE",
-            "Operadores ferroviarios privados"
+            {
+              "nombre": "Partido Popular",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Operadores ferroviarios privados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -665,8 +986,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Néstor Rego",
-            "Bloque Nacionalista Galego"
+            {
+              "nombre": "Néstor Rego",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Bloque Nacionalista Galego",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -675,8 +1002,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Emilio Delgado",
-            "Frente Amplio"
+            {
+              "nombre": "Emilio Delgado",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -685,8 +1018,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Trabajadores de Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Trabajadores de Adif",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -695,7 +1034,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Trabajadores ferroviarios"
+            {
+              "nombre": "Trabajadores ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -704,7 +1046,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Trabajadores ferroviarios"
+            {
+              "nombre": "Trabajadores ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -713,8 +1058,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PSOE",
-            "Frente Amplio"
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -723,9 +1074,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "PSOE",
-            "Frente Amplio",
-            "Senado"
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Senado",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -734,8 +1094,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio",
-            "PSOE"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "PSOE",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -744,7 +1110,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -753,7 +1122,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Frente Amplio"
+            {
+              "nombre": "Frente Amplio",
+              "tipo": "organizacion"
+            }
           ]
         }
       ]
@@ -773,8 +1145,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -783,7 +1161,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -792,7 +1173,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -801,7 +1185,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Equipos forenses"
+            {
+              "nombre": "Equipos forenses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -810,7 +1197,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -819,7 +1209,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -828,7 +1221,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro Integrado de Datos"
+            {
+              "nombre": "Centro Integrado de Datos",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -837,7 +1233,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -846,7 +1245,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -855,7 +1257,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Ciudadanos extranjeros desaparecidos"
+            {
+              "nombre": "Ciudadanos extranjeros desaparecidos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -864,8 +1269,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas",
-            "Centro de Atención a Familiares"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Centro de Atención a Familiares",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -874,8 +1285,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Atención a Familiares",
-            "Casa de Ejercicios"
+            {
+              "nombre": "Centro de Atención a Familiares",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Casa de Ejercicios",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -884,8 +1301,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Psicólogos",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Psicólogos",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -894,9 +1317,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guillermo Fouce",
-            "Comisionado de Salud Mental",
-            "Psicología sin Fronteras"
+            {
+              "nombre": "Guillermo Fouce",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Comisionado de Salud Mental",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Psicología sin Fronteras",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -905,7 +1337,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -914,8 +1349,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Psicólogos",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Psicólogos",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -924,8 +1365,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Psicólogos",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Psicólogos",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -934,8 +1381,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas",
-            "Psicólogos"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Psicólogos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -944,9 +1397,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Psicólogos",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Psicólogos",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -955,7 +1417,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -964,7 +1429,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas"
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -973,8 +1441,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro Integrado de Datos",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Centro Integrado de Datos",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -983,7 +1457,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -992,8 +1469,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1002,8 +1485,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Servicio de Criminalística de la Guardia Civil",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Servicio de Criminalística de la Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1012,7 +1501,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1021,7 +1513,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1030,7 +1525,10 @@
           "tipo_atribucion": "propia",
           "certeza": "probable",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1039,7 +1537,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "probable",
           "entidades": [
-            "Centro Integrado de Datos"
+            {
+              "nombre": "Centro Integrado de Datos",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1048,7 +1549,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro Integrado de Datos"
+            {
+              "nombre": "Centro Integrado de Datos",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1057,7 +1561,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Ciudadanos extranjeros desaparecidos"
+            {
+              "nombre": "Ciudadanos extranjeros desaparecidos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1066,8 +1573,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Ministerio de Exteriores de Francia",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Ministerio de Exteriores de Francia",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1076,8 +1589,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno francés",
-            "Familia de la víctima francesa"
+            {
+              "nombre": "Gobierno francés",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familia de la víctima francesa",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1086,8 +1605,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno francés",
-            "Afectados por el accidente ferroviario de Urda"
+            {
+              "nombre": "Gobierno francés",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Afectados por el accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1096,8 +1621,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno francés",
-            "Familia de la víctima francesa"
+            {
+              "nombre": "Gobierno francés",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familia de la víctima francesa",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1106,8 +1637,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno francés",
-            "España"
+            {
+              "nombre": "Gobierno francés",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "España",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1116,7 +1653,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Instituto de Medicina Legal y Ciencias Forenses de Toledo y Ciudad Real"
+            {
+              "nombre": "Instituto de Medicina Legal y Ciencias Forenses de Toledo y Ciudad Real",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1125,8 +1665,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Equipos forenses",
-            "Guardia Civil"
+            {
+              "nombre": "Equipos forenses",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1135,7 +1681,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Médicos forenses"
+            {
+              "nombre": "Médicos forenses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1144,8 +1693,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Ministerio de Presidencia, Justicia y Relaciones con las Cortes",
-            "Médicos forenses"
+            {
+              "nombre": "Ministerio de Presidencia, Justicia y Relaciones con las Cortes",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Médicos forenses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1154,7 +1709,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Técnicos de autopsia"
+            {
+              "nombre": "Técnicos de autopsia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1163,7 +1721,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Instituto Nacional de Toxicología"
+            {
+              "nombre": "Instituto Nacional de Toxicología",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1172,8 +1733,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Familiares de los desaparecidos"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familiares de los desaparecidos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1182,9 +1749,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Equipos forenses",
-            "Psicólogos",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Equipos forenses",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Psicólogos",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1193,8 +1769,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Unidad Militar de Emergencias",
-            "Equipos forenses"
+            {
+              "nombre": "Unidad Militar de Emergencias",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Equipos forenses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1203,7 +1785,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Participantes en el rescate"
+            {
+              "nombre": "Participantes en el rescate",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1212,7 +1797,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Voluntarios"
+            {
+              "nombre": "Voluntarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1221,8 +1809,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Participantes en el rescate"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Participantes en el rescate",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1231,8 +1825,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1241,8 +1841,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Agentes heridos"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Agentes heridos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1251,8 +1857,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Familiares de los agentes heridos"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familiares de los agentes heridos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1261,7 +1873,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1270,9 +1885,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Iryo",
-            "Renfe"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1281,7 +1905,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1290,7 +1917,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1306,8 +1936,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Pasajeros de los trenes accidentados"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Pasajeros de los trenes accidentados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1316,8 +1952,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Pasajeros de los trenes accidentados"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Pasajeros de los trenes accidentados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1326,9 +1968,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         }
       ]
@@ -1348,7 +1999,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Pedro Sánchez"
+            {
+              "nombre": "Pedro Sánchez",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1357,7 +2011,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro Nacional de Seguimiento y Coordinación de Emergencias"
+            {
+              "nombre": "Centro Nacional de Seguimiento y Coordinación de Emergencias",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1366,7 +2023,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Fernando Grande-Marlaska"
+            {
+              "nombre": "Fernando Grande-Marlaska",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1375,7 +2035,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Organismos e instituciones implicados en la gestión del accidente de Urda"
+            {
+              "nombre": "Organismos e instituciones implicados en la gestión del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1391,7 +2054,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1400,8 +2066,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Pedro Sánchez",
-            "Centro Nacional de Seguimiento y Coordinación de Emergencias"
+            {
+              "nombre": "Pedro Sánchez",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Centro Nacional de Seguimiento y Coordinación de Emergencias",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1410,7 +2082,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Servicios de emergencias"
+            {
+              "nombre": "Servicios de emergencias",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1419,7 +2094,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Servicios de emergencias"
+            {
+              "nombre": "Servicios de emergencias",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1428,9 +2106,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Administración General del Estado",
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Administración General del Estado",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1439,7 +2126,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Administraciones públicas"
+            {
+              "nombre": "Administraciones públicas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1448,7 +2138,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Ciudadanía de Castilla-La Mancha"
+            {
+              "nombre": "Ciudadanía de Castilla-La Mancha",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1457,7 +2150,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Servidores públicos"
+            {
+              "nombre": "Servidores públicos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1466,7 +2162,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Servicios de emergencias"
+            {
+              "nombre": "Servicios de emergencias",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1475,8 +2174,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Instituto de Medicina Legal y Ciencias Forenses de Toledo y Ciudad Real",
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Instituto de Medicina Legal y Ciencias Forenses de Toledo y Ciudad Real",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1485,7 +2190,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1494,8 +2202,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1504,7 +2218,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1513,7 +2230,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1522,7 +2242,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas tras el accidente de Urda"
+            {
+              "nombre": "Personas desaparecidas tras el accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1531,7 +2254,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas tras el accidente de Urda"
+            {
+              "nombre": "Personas desaparecidas tras el accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1540,7 +2266,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas tras el accidente de Urda"
+            {
+              "nombre": "Personas desaparecidas tras el accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1549,7 +2278,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas tras el accidente de Urda"
+            {
+              "nombre": "Personas desaparecidas tras el accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1558,7 +2290,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas tras el accidente de Urda"
+            {
+              "nombre": "Personas desaparecidas tras el accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1599,7 +2334,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1608,7 +2346,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1617,8 +2358,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Guardia Civil"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1627,7 +2374,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1636,7 +2386,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1645,7 +2398,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1654,8 +2410,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Viajeros del AVE"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Viajeros del AVE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1664,8 +2426,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Tanatorio de Dos Hermanas"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Tanatorio de Dos Hermanas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1674,9 +2442,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Familiares y amigos de José Manuel Pineda",
-            "Tanatorio de Dos Hermanas"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Tanatorio de Dos Hermanas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1685,8 +2462,14 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Madre de José Manuel Pineda",
-            "José Manuel Pineda"
+            {
+              "nombre": "Madre de José Manuel Pineda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1695,7 +2478,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1704,7 +2490,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares y amigos de José Manuel Pineda"
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1713,7 +2502,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1722,7 +2514,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1731,9 +2526,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Unidad Técnica de Policía Judicial",
-            "Guardia Civil"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Unidad Técnica de Policía Judicial",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1742,8 +2546,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Familiares y amigos de José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1752,7 +2562,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares y amigos de José Manuel Pineda"
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1761,7 +2574,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Familiares de las víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1770,7 +2586,10 @@
           "tipo_atribucion": "propia",
           "certeza": "posible",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1779,8 +2598,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda",
-            "Familiares y amigos de José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1789,7 +2614,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares y amigos de José Manuel Pineda"
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1798,8 +2626,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Tanatorio de Dos Hermanas",
-            "Familiares y amigos de José Manuel Pineda"
+            {
+              "nombre": "Tanatorio de Dos Hermanas",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familiares y amigos de José Manuel Pineda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1808,7 +2642,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1817,7 +2654,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan José García Palacios"
+            {
+              "nombre": "Juan José García Palacios",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1826,8 +2666,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan José García Palacios",
-            "Guardia Civil"
+            {
+              "nombre": "Juan José García Palacios",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1836,7 +2682,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan José García Palacios"
+            {
+              "nombre": "Juan José García Palacios",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1845,7 +2694,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan José García Palacios"
+            {
+              "nombre": "Juan José García Palacios",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1854,7 +2706,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan José García Palacios"
+            {
+              "nombre": "Juan José García Palacios",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1863,7 +2718,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Juan José García Palacios"
+            {
+              "nombre": "Juan José García Palacios",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1872,7 +2730,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1881,9 +2742,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Arzobispo de Sevilla",
-            "Catedral de Sevilla",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Arzobispo de Sevilla",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Catedral de Sevilla",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1892,7 +2762,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familias sevillanas"
+            {
+              "nombre": "Familias sevillanas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1901,7 +2774,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Tanatorio de Dos Hermanas"
+            {
+              "nombre": "Tanatorio de Dos Hermanas",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -1910,7 +2786,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Manuel Pineda"
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1919,8 +2798,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda",
-            "Familiares y amigos de las víctimas"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares y amigos de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1943,8 +2828,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Madre de José Manuel Pineda",
-            "José Manuel Pineda"
+            {
+              "nombre": "Madre de José Manuel Pineda",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "José Manuel Pineda",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -1953,7 +2844,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         }
       ]
@@ -1987,7 +2881,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Equipos de emergencia"
+            {
+              "nombre": "Equipos de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -1996,8 +2893,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Puesto de Mando Avanzado",
-            "Equipos de emergencia"
+            {
+              "nombre": "Puesto de Mando Avanzado",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Equipos de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2006,7 +2909,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Puesto de Mando Avanzado"
+            {
+              "nombre": "Puesto de Mando Avanzado",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2015,8 +2921,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2025,7 +2937,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2034,7 +2949,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2043,7 +2961,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2052,8 +2973,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2062,7 +2989,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2071,8 +3001,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2081,7 +3017,10 @@
           "tipo_atribucion": "propia",
           "certeza": "posible",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2090,7 +3029,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2099,9 +3041,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Criminalística de la Guardia Civil",
-            "Policía Judicial"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Criminalística de la Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Policía Judicial",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2110,7 +3061,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2119,7 +3073,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2128,7 +3085,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2137,7 +3097,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "posible",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2146,8 +3109,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro Integrado de Datos",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Centro Integrado de Datos",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2156,7 +3125,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2165,7 +3137,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Familiares de las víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2174,7 +3149,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2183,7 +3161,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2192,7 +3173,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2201,8 +3185,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Profesionales forenses",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Profesionales forenses",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2211,7 +3201,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Familiares de las víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2220,8 +3213,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil",
-            "Personas desaparecidas"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2230,7 +3229,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2239,7 +3241,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2248,7 +3253,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2257,7 +3265,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2266,7 +3277,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2275,7 +3289,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2284,8 +3301,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Personas desaparecidas",
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Personas desaparecidas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2294,7 +3317,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Profesionales forenses"
+            {
+              "nombre": "Profesionales forenses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2303,7 +3329,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Profesionales forenses"
+            {
+              "nombre": "Profesionales forenses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2312,7 +3341,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Familiares de las víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Familiares de las víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2321,7 +3353,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de Castilla-La Mancha"
+            {
+              "nombre": "Gobierno de Castilla-La Mancha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2330,7 +3365,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Unidad Militar de Emergencias"
+            {
+              "nombre": "Unidad Militar de Emergencias",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2339,7 +3377,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Coordinación Operativa Integrada de Toledo"
+            {
+              "nombre": "Centro de Coordinación Operativa Integrada de Toledo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2348,7 +3389,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Equipos de emergencia"
+            {
+              "nombre": "Equipos de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2364,8 +3408,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "José Andrés",
-            "World Central Kitchen"
+            {
+              "nombre": "José Andrés",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2374,7 +3424,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2383,8 +3436,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen",
-            "Equipos de emergencia"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Equipos de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2393,7 +3452,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2402,7 +3464,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2411,7 +3476,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2420,7 +3488,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2429,7 +3500,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2438,11 +3512,26 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen",
-            "Agentes",
-            "Militares",
-            "Voluntarios",
-            "Equipos de emergencia"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Agentes",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Militares",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Voluntarios",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Equipos de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2451,11 +3540,26 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen",
-            "Vecinos de Urda",
-            "Vecinos de Los Yébenes",
-            "Vecinos de Consuegra",
-            "Establecimientos locales"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Vecinos de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Vecinos de Los Yébenes",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Vecinos de Consuegra",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Establecimientos locales",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2464,7 +3568,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2473,8 +3580,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "World Central Kitchen",
-            "Equipos de emergencia"
+            {
+              "nombre": "World Central Kitchen",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Equipos de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         }
       ]
@@ -2494,7 +3607,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -2503,8 +3619,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2513,8 +3635,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2551,8 +3679,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2561,8 +3695,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2571,8 +3711,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2588,7 +3734,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Maquinistas"
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2597,7 +3746,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Maquinistas"
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2641,7 +3793,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Maquinistas"
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2650,7 +3805,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Maquinistas"
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2659,9 +3817,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "AVE",
-            "Maquinista del AVE"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinista del AVE",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -2670,8 +3837,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "AVE"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2680,8 +3853,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2690,9 +3869,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "Iryo",
-            "Maquinista de Iryo"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinista de Iryo",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -2701,8 +3889,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "Iryo"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2711,7 +3905,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2720,7 +3917,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2729,8 +3929,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Iryo"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2739,8 +3945,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Jueza responsable de la investigación"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Jueza responsable de la investigación",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -2749,8 +3961,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Maquinista de Iryo",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "Maquinista de Iryo",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2759,8 +3977,14 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Maquinista de Iryo",
-            "Iryo"
+            {
+              "nombre": "Maquinista de Iryo",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2769,8 +3993,14 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Maquinista de Iryo",
-            "Iryo"
+            {
+              "nombre": "Maquinista de Iryo",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2779,9 +4009,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Maquinista de Iryo",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinista de Iryo",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2790,9 +4029,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2801,8 +4049,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2811,9 +4065,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2822,9 +4085,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Operarios del Centro de Regulación y Control de Atocha",
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "Operarios del Centro de Regulación y Control de Atocha",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2833,8 +4105,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2843,9 +4121,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro de Regulación y Control de Atocha",
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2854,8 +4141,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2864,9 +4157,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2875,7 +4177,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2884,9 +4189,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo",
-            "Maquinista del AVE"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinista del AVE",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -2895,8 +4209,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2919,8 +4239,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2929,8 +4255,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Centro de Regulación y Control de Atocha"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Centro de Regulación y Control de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2939,7 +4271,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2962,7 +4297,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -2971,7 +4309,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Maquinistas"
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -2980,8 +4321,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Maquinista del AVE",
-            "AVE"
+            {
+              "nombre": "Maquinista del AVE",
+              "tipo": "cargo"
+            },
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2990,7 +4337,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AVE"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -2999,8 +4349,14 @@
           "tipo_atribucion": "propia",
           "certeza": "probable",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3009,8 +4365,14 @@
           "tipo_atribucion": "propia",
           "certeza": "posible",
           "entidades": [
-            "AVE",
-            "Iryo"
+            {
+              "nombre": "AVE",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3089,7 +4451,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Metro de Múnich"
+            {
+              "nombre": "Metro de Múnich",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3098,7 +4463,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Metro de Düsseldorf"
+            {
+              "nombre": "Metro de Düsseldorf",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3107,7 +4475,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Metro de Viena"
+            {
+              "nombre": "Metro de Viena",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3123,7 +4494,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Unión Europea"
+            {
+              "nombre": "Unión Europea",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3192,8 +4566,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Ministerio de Transportes"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ministerio de Transportes",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3202,7 +4582,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3211,8 +4594,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Ministerio de Transportes"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ministerio de Transportes",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3221,7 +4610,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3230,7 +4622,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3239,7 +4634,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3248,7 +4646,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3257,7 +4658,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3266,7 +4670,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3275,7 +4682,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3284,7 +4694,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3293,8 +4706,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Presidente del Gobierno de España"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Presidente del Gobierno de España",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -3422,7 +4841,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Unión Europea"
+            {
+              "nombre": "Unión Europea",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3431,7 +4853,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Unión Europea"
+            {
+              "nombre": "Unión Europea",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3440,7 +4865,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Unión Europea"
+            {
+              "nombre": "Unión Europea",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3456,8 +4884,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de España",
-            "Organismos competentes en materia ferroviaria"
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Organismos competentes en materia ferroviaria",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3466,8 +4900,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de España",
-            "Organismos competentes en materia ferroviaria"
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Organismos competentes en materia ferroviaria",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3476,8 +4916,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de España",
-            "Organismos competentes en materia ferroviaria"
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Organismos competentes en materia ferroviaria",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3486,8 +4932,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de España",
-            "Organismos competentes en materia ferroviaria"
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Organismos competentes en materia ferroviaria",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3496,7 +4948,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro de control ferroviario de Atocha"
+            {
+              "nombre": "Centro de control ferroviario de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3505,8 +4960,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro de control ferroviario de Atocha",
-            "Controladores ferroviarios"
+            {
+              "nombre": "Centro de control ferroviario de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Controladores ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3515,7 +4976,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Personal ferroviario"
+            {
+              "nombre": "Personal ferroviario",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3524,8 +4988,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Personal ferroviario",
-            "Centro de control ferroviario de Atocha"
+            {
+              "nombre": "Personal ferroviario",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Centro de control ferroviario de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3534,7 +5004,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro de control ferroviario de Atocha"
+            {
+              "nombre": "Centro de control ferroviario de Atocha",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3543,8 +5016,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Centro de control ferroviario de Atocha",
-            "Controladores ferroviarios"
+            {
+              "nombre": "Centro de control ferroviario de Atocha",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Controladores ferroviarios",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3574,7 +5053,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Sociedad española"
+            {
+              "nombre": "Sociedad española",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3583,7 +5065,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3592,7 +5077,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -3601,8 +5089,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Familia de Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Familia de Óscar Puente",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3618,7 +5112,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Sociedad española"
+            {
+              "nombre": "Sociedad española",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3627,7 +5124,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3636,7 +5136,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3645,7 +5148,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3654,7 +5160,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3663,7 +5172,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3672,7 +5184,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -3695,7 +5210,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3711,7 +5229,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3720,7 +5241,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3729,7 +5253,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3756,7 +5283,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3765,8 +5295,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3775,7 +5311,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3784,8 +5323,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3794,8 +5339,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3804,8 +5355,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3814,7 +5371,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3823,7 +5383,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3832,7 +5395,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3841,7 +5407,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3850,7 +5419,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3859,7 +5431,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3889,7 +5464,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3898,7 +5476,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3907,7 +5488,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3916,7 +5500,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3925,7 +5512,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3934,10 +5524,22 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Policía Judicial",
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Policía Judicial",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3946,7 +5548,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Guardia Civil"
+            {
+              "nombre": "Guardia Civil",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3955,7 +5560,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Tribunal de Instancia de Orgaz"
+            {
+              "nombre": "Tribunal de Instancia de Orgaz",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3964,8 +5572,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Adif"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3974,7 +5588,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3983,8 +5600,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Adif"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -3993,8 +5616,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Adif"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4003,8 +5632,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Adif"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4013,8 +5648,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Maquinistas"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4023,8 +5664,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT",
-            "Responsables de circulación"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Responsables de circulación",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4054,7 +5701,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "AITAT"
+            {
+              "nombre": "AITAT",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4070,8 +5720,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Maquinistas"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4094,9 +5750,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Unidad Militar de Emergencias",
-            "Bomberos",
-            "Policía Científica"
+            {
+              "nombre": "Unidad Militar de Emergencias",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Bomberos",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Policía Científica",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4137,7 +5802,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4146,7 +5814,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4155,7 +5826,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4178,7 +5852,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Toledo"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Toledo",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4187,7 +5864,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4196,8 +5876,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4206,7 +5892,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Pasajeros de los trenes accidentados"
+            {
+              "nombre": "Pasajeros de los trenes accidentados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4215,8 +5904,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Ministerio de Transportes"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ministerio de Transportes",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4225,8 +5920,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Óscar Puente"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -4235,8 +5936,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Óscar Puente"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -4245,7 +5952,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -4254,7 +5964,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -4263,8 +5976,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Víctimas del accidente ferroviario de Toledo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Toledo",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4273,7 +5992,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4282,7 +6004,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Toledo"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Toledo",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4291,8 +6016,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Víctimas del accidente ferroviario de Toledo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Toledo",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4301,9 +6032,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Víctimas del accidente ferroviario de Toledo",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Toledo",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4312,9 +6052,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Pasajeros de los trenes accidentados",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Pasajeros de los trenes accidentados",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4323,9 +6072,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Víctimas del accidente ferroviario de Toledo",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente ferroviario de Toledo",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4334,8 +6092,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Autoridades"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Autoridades",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4344,8 +6108,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Servicios de emergencia"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Servicios de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4354,7 +6124,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4363,7 +6136,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4372,7 +6148,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4420,7 +6199,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4429,8 +6211,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta",
-            "Familiares y allegados de las víctimas"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Familiares y allegados de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4439,8 +6227,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta",
-            "Personas afectadas por el accidente ferroviario de Urda"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Personas afectadas por el accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4449,11 +6243,26 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta",
-            "Servicios de emergencia",
-            "Profesionales sanitarios",
-            "Fuerzas y cuerpos de seguridad",
-            "Trabajadores de rescate y asistencia"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Servicios de emergencia",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Profesionales sanitarios",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Fuerzas y cuerpos de seguridad",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Trabajadores de rescate y asistencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4469,7 +6278,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4478,8 +6290,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta",
-            "Ciudadanía de Castilla-La Mancha"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Ciudadanía de Castilla-La Mancha",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4488,8 +6306,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta",
-            "Sociedad española"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Sociedad española",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4498,7 +6322,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Sociedad española"
+            {
+              "nombre": "Sociedad española",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4507,7 +6334,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4516,7 +6346,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4525,7 +6358,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4534,7 +6370,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4543,8 +6382,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "CCOO Ceuta",
-            "Personas heridas en el accidente ferroviario de Urda"
+            {
+              "nombre": "CCOO Ceuta",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Personas heridas en el accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         }
       ]
@@ -4592,7 +6437,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Ciudadanos surcoreanos"
+            {
+              "nombre": "Ciudadanos surcoreanos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4601,7 +6449,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Ciudadanos surcoreanos"
+            {
+              "nombre": "Ciudadanos surcoreanos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4610,7 +6461,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Lee Jae Myung"
+            {
+              "nombre": "Lee Jae Myung",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -4619,7 +6473,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Embajada de Corea del Sur en España"
+            {
+              "nombre": "Embajada de Corea del Sur en España",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4628,8 +6485,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Embajada de Corea del Sur en España",
-            "Ciudadanos surcoreanos"
+            {
+              "nombre": "Embajada de Corea del Sur en España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Ciudadanos surcoreanos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4638,7 +6501,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Embajada de Corea del Sur en España"
+            {
+              "nombre": "Embajada de Corea del Sur en España",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4647,8 +6513,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de Corea del Sur",
-            "Ciudadanos surcoreanos"
+            {
+              "nombre": "Gobierno de Corea del Sur",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Ciudadanos surcoreanos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4657,8 +6529,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Lee Jae Myung",
-            "Heridos del accidente de Urda"
+            {
+              "nombre": "Lee Jae Myung",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Heridos del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4667,8 +6545,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Sanae Takaichi",
-            "Gobierno de Japón"
+            {
+              "nombre": "Sanae Takaichi",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Gobierno de Japón",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4677,7 +6561,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Ciudadanos japoneses"
+            {
+              "nombre": "Ciudadanos japoneses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4686,9 +6573,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de España",
-            "Sanae Takaichi",
-            "Ciudadanos japoneses"
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Sanae Takaichi",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ciudadanos japoneses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4697,8 +6593,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de España",
-            "Ciudadanos japoneses"
+            {
+              "nombre": "Gobierno de España",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Ciudadanos japoneses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4707,8 +6609,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de Japón",
-            "Ciudadanos japoneses"
+            {
+              "nombre": "Gobierno de Japón",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Ciudadanos japoneses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4717,8 +6625,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Gobierno de Japón",
-            "Ciudadanos japoneses"
+            {
+              "nombre": "Gobierno de Japón",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Ciudadanos japoneses",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4727,10 +6641,22 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Sanae Takaichi",
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas del accidente de Urda",
-            "Sociedad española"
+            {
+              "nombre": "Sanae Takaichi",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Sociedad española",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4739,10 +6665,22 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Lee Jae Myung",
-            "Víctimas del accidente de Urda",
-            "Familiares de las víctimas del accidente de Urda",
-            "Sociedad española"
+            {
+              "nombre": "Lee Jae Myung",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Sociedad española",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4765,9 +6703,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Autoridades locales españolas",
-            "Autoridades nacionales españolas",
-            "Víctimas del accidente de Urda"
+            {
+              "nombre": "Autoridades locales españolas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Autoridades nacionales españolas",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Víctimas del accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4776,8 +6723,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Gobiernos extranjeros",
-            "Ciudadanos extranjeros afectados por el accidente de Urda"
+            {
+              "nombre": "Gobiernos extranjeros",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Ciudadanos extranjeros afectados por el accidente de Urda",
+              "tipo": "colectivo"
+            }
           ]
         }
       ]
@@ -4797,7 +6750,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4806,7 +6762,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4815,7 +6774,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4824,9 +6786,18 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Adif",
-            "Maquinista del tren de Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinista del tren de Iryo",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -4835,8 +6806,14 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Maquinistas"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinistas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4845,8 +6822,14 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Renfe"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4855,8 +6838,14 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Renfe"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4865,7 +6854,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4874,7 +6866,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Víctimas del accidente ferroviario de Urda"
+            {
+              "nombre": "Víctimas del accidente ferroviario de Urda",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -4883,8 +6878,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Ministerio de Transportes"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ministerio de Transportes",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4900,7 +6901,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4923,8 +6927,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Renfe"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4940,7 +6950,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Servicios de emergencia"
+            {
+              "nombre": "Servicios de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         }
       ]
@@ -4960,8 +6973,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4977,7 +6996,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -4986,8 +7008,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera",
-            "Renfe"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -4996,8 +7024,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera",
-            "Canal Sur Radio"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Canal Sur Radio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5006,7 +7040,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5015,7 +7052,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5024,7 +7064,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5033,7 +7076,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5042,7 +7088,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5051,8 +7100,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "probable",
           "entidades": [
-            "Manuel Bandera",
-            "Renfe"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5061,7 +7116,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5070,7 +7128,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5079,7 +7140,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5088,7 +7152,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5097,8 +7164,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Pasajeros del AVE"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Pasajeros del AVE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5107,7 +7180,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5116,8 +7192,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera",
-            "Renfe"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5126,7 +7208,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Pasajeros del AVE"
+            {
+              "nombre": "Pasajeros del AVE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5135,7 +7220,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5144,8 +7232,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera",
-            "Renfe"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5154,7 +7248,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5163,7 +7260,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5172,7 +7272,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5181,7 +7284,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5190,8 +7296,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera",
-            "Pasajeros del AVE"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Pasajeros del AVE",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5200,8 +7312,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera",
-            "Iryo"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5210,7 +7328,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Manuel Bandera"
+            {
+              "nombre": "Manuel Bandera",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5219,8 +7340,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva",
-            "Renfe"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5229,8 +7356,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva",
-            "Ghenova"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ghenova",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5239,7 +7372,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Ghenova"
+            {
+              "nombre": "Ghenova",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5248,7 +7384,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5257,7 +7396,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Confederación de Empresarios de Andalucía"
+            {
+              "nombre": "Confederación de Empresarios de Andalucía",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5266,7 +7408,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Confederación de Empresarios de Andalucía"
+            {
+              "nombre": "Confederación de Empresarios de Andalucía",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5275,9 +7420,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva",
-            "Europa Press",
-            "Canal Sur Radio"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Europa Press",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Canal Sur Radio",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5286,8 +7440,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva",
-            "Renfe"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5296,8 +7456,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva",
-            "Renfe"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5306,7 +7472,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5315,7 +7484,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5324,7 +7496,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5333,8 +7508,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Cristina Cuerva",
-            "Servicios de emergencia"
+            {
+              "nombre": "Cristina Cuerva",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Servicios de emergencia",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5357,7 +7538,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5366,9 +7550,18 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Víctimas del accidente",
-            "Familiares de las víctimas"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Víctimas del accidente",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Familiares de las víctimas",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5377,8 +7570,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Allegados de los afectados"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Allegados de los afectados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5387,8 +7586,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Viajeros afectados"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Viajeros afectados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5397,8 +7602,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Viajeros afectados"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Viajeros afectados",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5407,8 +7618,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Servicios de emergencia",
-            "Víctimas del accidente"
+            {
+              "nombre": "Servicios de emergencia",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Víctimas del accidente",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5417,7 +7634,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Autoridades"
+            {
+              "nombre": "Autoridades",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5426,8 +7646,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Autoridades",
-            "Víctimas del accidente"
+            {
+              "nombre": "Autoridades",
+              "tipo": "colectivo"
+            },
+            {
+              "nombre": "Víctimas del accidente",
+              "tipo": "colectivo"
+            }
           ]
         }
       ]
@@ -5454,8 +7680,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Ministerio de Transportes y Movilidad Sostenible"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Ministerio de Transportes y Movilidad Sostenible",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5464,7 +7696,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            }
           ]
         },
         {
@@ -5473,8 +7708,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Renfe"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5483,8 +7724,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Renfe"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5493,8 +7740,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Iryo",
-            "Renfe"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5503,7 +7756,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5512,7 +7768,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5521,8 +7780,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Óscar Puente",
-            "Adif"
+            {
+              "nombre": "Óscar Puente",
+              "tipo": "persona"
+            },
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5545,8 +7810,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Renfe"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5576,7 +7847,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5585,7 +7859,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5594,7 +7871,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5603,8 +7883,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5613,7 +7899,10 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Iryo"
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5622,9 +7911,18 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Renfe",
-            "Iryo"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Renfe",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5654,7 +7952,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5663,8 +7964,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Maquinistas de los seis trenes detenidos"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinistas de los seis trenes detenidos",
+              "tipo": "colectivo"
+            }
           ]
         },
         {
@@ -5673,7 +7980,10 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5682,8 +7992,14 @@
           "tipo_atribucion": "externa_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Maquinista no identificado"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Maquinista no identificado",
+              "tipo": "cargo"
+            }
           ]
         },
         {
@@ -5692,7 +8008,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5701,7 +8020,10 @@
           "tipo_atribucion": "externa_no_identificada",
           "certeza": "cierta",
           "entidades": [
-            "Adif"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5717,8 +8039,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Iryo"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5727,8 +8055,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Iryo"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         },
         {
@@ -5737,8 +8071,14 @@
           "tipo_atribucion": "propia",
           "certeza": "cierta",
           "entidades": [
-            "Adif",
-            "Iryo"
+            {
+              "nombre": "Adif",
+              "tipo": "organizacion"
+            },
+            {
+              "nombre": "Iryo",
+              "tipo": "organizacion"
+            }
           ]
         }
       ]

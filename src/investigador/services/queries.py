@@ -36,6 +36,7 @@ CREATE TABLE IF NOT EXISTS afirmaciones (
 CREATE TABLE IF NOT EXISTS afirmacion_entidades (
     afirmacion_id INTEGER NOT NULL REFERENCES afirmaciones(id) ON DELETE CASCADE,
     entidad       TEXT NOT NULL,
+    tipo          TEXT CHECK (tipo IN ('persona', 'organizacion', 'cargo', 'colectivo')),
     PRIMARY KEY (afirmacion_id, entidad)
 );
 """
@@ -119,13 +120,16 @@ def load_corpus_table(conn: sqlite3.Connection, corpus: list[dict]) -> dict:
                 afirmacion_id = cur.lastrowid
                 n_afirmaciones += 1
 
-                for entidad in info.get("entidades") or []:
-                    entidad = entidad.strip()
+                for raw in info.get("entidades") or []:
+                    entidad, tipo = _parse_entity(raw)
                     if not entidad:
                         continue
                     cur = conn.execute(
-                        "INSERT OR IGNORE INTO afirmacion_entidades (afirmacion_id, entidad) VALUES (?, ?)",
-                        (afirmacion_id, entidad),
+                        """
+                        INSERT OR IGNORE INTO afirmacion_entidades (afirmacion_id, entidad, tipo)
+                        VALUES (?, ?, ?)
+                        """,
+                        (afirmacion_id, entidad, tipo),
                     )
                     n_entidades += cur.rowcount
 
@@ -134,6 +138,20 @@ def load_corpus_table(conn: sqlite3.Connection, corpus: list[dict]) -> dict:
         "afirmaciones": n_afirmaciones,
         "entidades": n_entidades,
     }
+
+
+def _parse_entity(raw) -> tuple[str, str | None]:
+    """
+    Devuelve (nombre, tipo) de una entidad.
+
+    Acepta el formato actual (dict o pydantic `Entidad` con `nombre` y `tipo`) y el
+    formato antiguo (string suelto), en cuyo caso el tipo es None.
+    """
+    if hasattr(raw, "model_dump"):
+        raw = raw.model_dump()
+    if isinstance(raw, str):
+        return raw.strip(), None
+    return (raw.get("nombre") or "").strip(), raw.get("tipo")
 
 
 def _get_analysis(noticia: dict) -> list[dict]:

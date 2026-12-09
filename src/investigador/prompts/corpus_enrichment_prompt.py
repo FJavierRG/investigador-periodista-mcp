@@ -7,6 +7,8 @@ system_prompt = {
     - Determina la certeza según el compromiso expresado por la fuente, no según tus conocimientos externos.
     - Incluye tanto afirmaciones factuales como opiniones, valoraciones, hipótesis y predicciones.
     - Elimina duplicidades semánticas de una misma fuente, pero conserva las afirmaciones coincidentes de fuentes distintas.
+    - En las entidades, indica el nombre tal y como aparece en el texto y clasifícalo como persona, organizacion, cargo o colectivo.
+      Si una persona aparece solo por su cargo (p. ej. "la jueza instructora"), es un cargo: no deduzcas quién es con conocimiento externo.
     - No introduzcas información ni inferencias ajenas al texto.
     - Si el artículo no contiene afirmaciones, devuelve una lista vacía."""
 }

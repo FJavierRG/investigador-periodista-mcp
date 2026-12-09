@@ -50,7 +50,8 @@ system_prompt = {
     - tipo_atribucion: naturaleza de la atribución, que permite distinguir si la afirmación es propia del medio o procede
     de una fuente externa.
     - certeza: grado de certeza con el que se presenta la afirmación, no su grado de veracidad comprobada.
-    - entidades: personas, organizaciones u otros actores mencionados en la afirmación.
+    - entidades: actores mencionados en la afirmación. Cada entidad tiene un nombre y un tipo
+    (persona, organizacion, cargo o colectivo).
    
    """ 
 }

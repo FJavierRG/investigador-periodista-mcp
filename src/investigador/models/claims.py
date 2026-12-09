@@ -1,6 +1,25 @@
 from pydantic import BaseModel, Field
 from typing import Literal
 
+class Entidad(BaseModel):
+    """Actor mencionado en una afirmación"""
+
+    nombre: str = Field(
+        description="Nombre tal y como aparece en el texto, sin añadir información ajena al artículo."
+    )
+
+    tipo: Literal[
+        "persona",
+        "organizacion",
+        "cargo",
+        "colectivo"
+    ] = Field(
+        description="Naturaleza de la entidad. Persona = individuo identificado por su nombre. "
+        "Organizacion = institución, empresa, partido, medio u otra entidad con nombre propio. "
+        "Cargo = persona referida solo por su puesto o función, sin nombre (p. ej. 'el ministro', 'la jueza instructora'). "
+        "Colectivo = grupo de personas sin nombre propio (p. ej. 'las víctimas', 'los maquinistas')."
+    )
+
 class Informacion(BaseModel):
     """Afirmación extraída de una noticia"""
 
@@ -30,8 +49,8 @@ class Informacion(BaseModel):
         description="Grado de compromiso epistémico expresado por la fuente, independientemente de la veracidad de la afirmación."
     )
 
-    entidades: list[str] = Field(
-        description="Personas, organizaciones o colectivos a los que hace referencia la afirmación."
+    entidades: list[Entidad] = Field(
+        description="Personas, organizaciones, cargos o colectivos a los que hace referencia la afirmación."
     )
 
 class Noticia(BaseModel):
