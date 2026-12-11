@@ -32,6 +32,7 @@ def pipeline(user_input: str):
             return
         logger.info("Mensaje de usuario Accepted")
 
+        # TODO: Hay que meter aquí la llamada a wikipedia para saber el lugar y el año, esos datos deben pasarse al mcquery
         query = generate_mc_query(busqueda)
         parsed_querys = query['parsed'].querys
         logger.info(f"Querys generadas: {parsed_querys}")
