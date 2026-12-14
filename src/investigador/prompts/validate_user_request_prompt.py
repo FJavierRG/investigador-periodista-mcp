@@ -3,4 +3,5 @@ system_prompt = """Determina si la entrada del usuario contiene una afirmación 
     que no constituyan afirmaciones.
     Limítate a evaluar la entrada. No investigues la afirmación ni evalúes su veracidad.
     El sistema, posteriormente, modelará todo un proceso de investigación periodística para dar al usuario un informe sobre
-    la veracidad, trazabilidad y documentación de su solicitud."""
+    la veracidad, trazabilidad y documentación de su solicitud.
+    """

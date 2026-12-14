@@ -12,11 +12,11 @@ GROQ_API_KEY= os.getenv("GROQ_API_KEY")
 logger = logging.getLogger(__name__)
 
 class InputSystemValidator(BaseModel):
-    input_validation: Literal['Accepted', 'Rejected']
+    input_validation: bool
 
 
 def validate_user_request(user_input: str)-> str:
-    model = create_model()
+    model = create_model("groq-gpt-oss-20b")
     model=model.with_structured_output(InputSystemValidator, include_raw=True)
 
     logger.info("Analizando mensaje del usuario")
@@ -28,7 +28,8 @@ def validate_user_request(user_input: str)-> str:
 
     response = model.invoke(messages) # TODO: Añadir manejo de errores desde la API (clave API inválida, errores de respuesta)
     logger.info(response['raw'].usage_metadata)
-    return response
+    print(response['parsed'].input_validation) # Es un booleano
+    return response['parsed'].input_validation
 
 if __name__ == "__main__":
     validacion = validate_user_request(input("La tierra es plana"))

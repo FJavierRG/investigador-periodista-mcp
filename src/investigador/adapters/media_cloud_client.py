@@ -132,11 +132,9 @@ class MediaCloudClient:
         return self._structure_news_output(pages)
 
 
-def main():
+
+if __name__ == '__main__':
     mc_client = MediaCloudClient()
     query = 'article_title:"Urda" AND accidente', '"Urda" AND (accidente OR colisión)', '"Urda" AND accidente AND (vehículo OR tráfico)'
     noticias = mc_client.get_news(query=query)
     print(noticias)
-
-if __name__ == '__main__':
-    main()
