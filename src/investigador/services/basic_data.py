@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field
 from investigador.adapters.wikipedia_client import get_wikipedia_data
 import logging
 
-class BasicData(BaseModel): # Esto irá para el agente encargado de buscar BasicData, no aquí
+class BasicData(BaseModel): 
     location: str = Field(description="Localización geográfica del hecho principal. Servirá para dirigir la investigación y acotar búsquedas futuras")
     start_year: int = Field (description="Año en la que se sitúa el hecho o empieza el hecho si abarca más de un año")
     end_year: int | None = Field(default= None, description="Año en el que termina el hecho solo si aexiste un rango relevante") 
@@ -15,6 +15,7 @@ def get_basic_data(wikipedia_query: str):
     Devuelve información geográfica y temporal sobre un acontecimiento específico.
     La búsqueda no es literal, busca por palabras claves separadas por espacio.
     Sensible a temas que se solapan.
+    Actualmente devuelve una única entrada, valorar si deberían ser varias y dejar al agente ppl organizar
     """
     # TODO: Desacoplar de wikipedia y añadir alternativas por si wikipedia no diera resultado.
     wiki_data = get_wikipedia_data(wikipedia_query)

@@ -32,7 +32,9 @@ def pipeline(user_input: str):
             return
         logger.info("Mensaje de usuario Accepted")
 
-        # TODO: Hay que meter aquí la llamada a wikipedia para saber el lugar y el año, esos datos deben pasarse al mcquery
+        # TODO: Hay que meter aquí la llamada a basic_data para saber el lugar y el año, esos datos deben pasarse al mcquery
+        # investigador/services/basic_data.py
+        
         query = generate_mc_query(busqueda)
         parsed_querys = query['parsed'].querys
         logger.info(f"Querys generadas: {parsed_querys}")
