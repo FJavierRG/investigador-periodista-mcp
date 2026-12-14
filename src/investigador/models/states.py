@@ -3,8 +3,8 @@ from dataclasses import dataclass
 @dataclass
 class MainState:
     claim: str
-    corpus_id: int
-    cartography_id: int
+    corpus_id: int | None
+    cartography_id: int | None
 
 @dataclass
 class New:
