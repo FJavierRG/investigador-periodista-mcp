@@ -1,49 +1,92 @@
 # Investigador
 
-Sistema de investigación periodística asistido por IA. A partir de un tema o acontecimiento, reúne lo que han publicado los medios y lo contrasta con fuentes especializadas (legales, científicas, técnicas), y lo presenta de forma estructurada.
+Aplicación que recibe una afirmación humana sobre un hecho, investiga cómo ha sido representada en los medios y devuelve un documento con la cartografía informativa de esa afirmación.
 
-El informe final no determina qué es verdad ni detecta bulos. Recoge, por un lado, lo que se ha dicho en los medios, quién ha dicho qué, qué grupos de opinión hay entorno a una información, qué contradicciones... y, por otro, lo que dicen las fuentes oficiales o especializadas.
+La cartografía no determina qué es verdad ni detecta bulos. Recoge lo que se ha dicho en los medios, quién ha dicho qué, qué grupos de opinión hay en torno a una información y qué contradicciones existen.
 
 ## Estado
 
 Proyecto en desarrollo temprano (estimación: en torno al 25 % implementado). La arquitectura y las interfaces cambiarán.
 
-## Flujo previsto
+Implementado como piezas sueltas:
+- Validación de la afirmación del usuario.
+- Cliente de Media Cloud con reintentos y control de límite de peticiones.
+- Extracción del contenido de las noticias.
+- Extracción estructurada de afirmaciones por noticia (fuente, tipo de atribución, certeza, entidades).
+- Consulta del corpus enriquecido sobre SQLite.
+- Esbozo del grafo principal (de momento solo la validación).
 
-```mermaid
-flowchart TD
-    A[Consulta del usuario] --> B[Validación de la petición]
-    B --> C[Contexto básico: lugar, fechas, agentes]
-    C --> D[Corpus de noticias]
-    D --> E[Extracción de afirmaciones por noticia]
-    E --> F[Cartografía de la información]
-    F --> G[Identificación de hipótesis a contrastar]
-    G --> H[Investigación especializada iterativa]
-    H --> I[Síntesis]
-    F --> J[Informe final]
-    I --> J
-
-    classDef done fill:#dbeafe,stroke:#1e40af,color:#000
-    classDef wip fill:#fef3c7,stroke:#92400e,color:#000
-    classDef todo fill:#f3f4f6,stroke:#6b7280,color:#000,stroke-dasharray: 4 3
-
-    class B,D,E done
-    class C,F wip
-    class G,H,I,J todo
-```
-
-Azul: implementado. Amarillo: en curso. Gris discontinuo: pendiente.
-
-Pasos de la cartografía: situar el suceso en tiempo y lugar, identificar a los agentes con voz, agrupar posturas y sus contradicciones, y analizar el trato mediático.
+Pendiente: los dos subgrafos, el procesamiento concurrente, la persistencia y los criterios de finalización de los agentes.
 
 ## Arquitectura
 
-- Orquestación del flujo con LangGraph (esbozo inicial del grafo principal).
-- Capa de adaptadores para servicios externos: Media Cloud, extracción de contenido web con Trafilatura, Wikipedia y modelos de lenguaje vía Groq.
-- Modelos Pydantic para las afirmaciones extraídas (fuente, tipo de atribución, grado de certeza, entidades).
-- Consulta del corpus enriquecido mediante SQLite. 
+Arquitectura híbrida que combina procesos deterministas con agentes autónomos, organizada con LangGraph en un grafo principal y dos subgrafos. Entre ambos subgrafos hay un corpus enriquecido que existe como entidad de datos independiente y reutilizable.
+
+- `CorpusGraph`: responsabilidad documental. Construye el material de investigación.
+- `ResearchGraph`: responsabilidad analítica. Investiga ese material y redacta la cartografía.
+
+### Grafo principal
+
+Orquesta el proceso completo sin conocer el detalle interno de cada subgrafo. El estado lleva la afirmación y referencias al corpus y a la cartografía, no los textos.
+
+```mermaid
+flowchart LR
+    S([START]) --> V[Validar afirmación]
+    V -->|válida| C[CorpusGraph]
+    V -->|inválida| E1([END])
+    C --> R[ResearchGraph]
+    R --> E2([END])
+```
+
+### CorpusGraph
+
+Un agente construye y reformula consultas a Media Cloud. Mientras recupera URLs, un pipeline concurrente extrae y enriquece las noticias.
+
+```mermaid
+flowchart TD
+    S([START]) --> A[Agente de recuperación]
+    A <--> T[ToolNode]
+    T -.- H["Localización temporal y espacial<br/>Consultas a Media Cloud"]
+    A -->|batches de URLs| Q[Cola de procesamiento]
+    Q --> X[Extracción con Trafilatura]
+    X --> N1[Análisis semántico]
+    X --> N2[Análisis del discurso]
+    X --> N3[Análisis de entidades]
+    X --> N4[Análisis de certeza]
+    N1 --> Y[Sincronización]
+    N2 --> Y
+    N3 --> Y
+    N4 --> Y
+    A -->|búsqueda completada| Y
+    Y --> C[Corpus enriquecido]
+    C --> E([END])
+```
+
+### ResearchGraph
+
+Proceso principalmente agéntico (patrón ReAct): el agente decide qué investigar en función de los resultados de sus consultas anteriores.
+
+```mermaid
+flowchart TD
+    S([START]) --> A[Agente investigador]
+    A --> D{tools_condition}
+    D -->|usa herramientas| T[ToolNode]
+    T --> A
+    D -->|finalizar| E([END])
+    T -.- H["Consultar corpus<br/>Detectar contradicciones<br/>Analizar grupos de opinión<br/>Investigar narrativas<br/>Comparar perspectivas"]
+```
+
+## Decisiones abiertas
+
+- Tecnología de almacenamiento de los corpus y sus enriquecimientos.
+- Implementación del procesamiento concurrente.
+- Criterios de suficiencia, diversidad y representatividad del corpus.
+- Criterios de finalización del agente investigador.
+- Persistencia, checkpoints y recuperación ante fallos.
 
 Está previsto servir el sistema como aplicación y exponer algunas de sus herramientas internas como servidores MCP independientes.
+
+## Estructura
 
 ```
 src/investigador/
@@ -54,5 +97,4 @@ src/investigador/
     prompts/      prompts del sistema
     services/     lógica de cada etapa
 tests/
-
 ```
