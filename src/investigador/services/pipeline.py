@@ -9,6 +9,9 @@ import pickle
 from rich import print
 from investigador.services.create_corpus import create_corpus
 import json # DEBUG
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parents[3] / "data"
 """
 Archivo de pegamento temporal para probar la integración de las funciones. 
 Se sustituirá por un sistema de grafos.
@@ -44,7 +47,7 @@ def pipeline(user_input: str):
             return
         
     else:# Mock de corpus para desarrollo
-        with open("/Users/fjrg/Developer/investigador-mcp/data/ejemplo_news_complete.pkl", mode="rb") as f:
+        with open(DATA_DIR / "ejemplo_news_complete.pkl", mode="rb") as f:
             corpus = pickle.load(f) # List[dict] con campos: contenido, date, id, medio, title, url
         logger.info("Se han cargado los datos de corpus de mock")
 
@@ -52,7 +55,7 @@ def pipeline(user_input: str):
         enricher = NewsEnricher()
         enriched_corpus = enricher.corpus_enrichment(corpus) # Peta por modelo gratuito. Mockear resultados
     else: # Mock de corpus enriquecido para desarrollo
-        with open("/Users/fjrg/Developer/investigador-mcp/data/mock_cartography.json", mode="rb") as f:
+        with open(DATA_DIR / "mock_cartography.json", mode="rb") as f:
             enriched_corpus = json.load(f)
 
     print(enriched_corpus[0])

@@ -16,6 +16,6 @@ class New:
 class CorpusState:
     location: str
     year: int
-    mc_query: str
+    mc_query: str # Si se mete MC como tool este campo sobrará, lo haría el agente en tiempo de ejecución
     corpus: list[New]
     # Puede que haga falta un corpus_id en el futuro para paralelizar la creación, enriquecimiento y posterior consulta del corpus
