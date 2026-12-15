@@ -1,3 +1,5 @@
+# SE ESTÁ MOVIENDO A TOOL
+
 from investigador.adapters.llm_factory import create_model
 from investigador.prompts.basic_data_prompt import system_prompt
 from rich import print

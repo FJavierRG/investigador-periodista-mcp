@@ -1,6 +1,8 @@
 from langchain.chat_models import init_chat_model
+from langchain.agents import create_agent
+from langchain_core.language_models import BaseChatModel
 
-GENERAL_CONFIG = {
+LLM_CONFIG = {
     "reasoning_format": "parsed",
     "timeout": None,
     "max_retries": 2,
@@ -21,9 +23,20 @@ MODEL_CONFIG = {
     }
 }
 
-def create_model(model_name: str, **kwargs):
+AGENT_CONFIG = {
+    "tools": [],
+    "system_prompt": "",
+    "response_format": None
+}
+
+def create_model(model_name: str, **kwargs)-> BaseChatModel:
     if model_name not in MODEL_CONFIG:
         raise ValueError("El modelo solicitado no está soportado")
     
-    config = GENERAL_CONFIG | MODEL_CONFIG[model_name] | kwargs
+    config = LLM_CONFIG | MODEL_CONFIG[model_name] | kwargs
     return init_chat_model(**config)
+
+def build_agent(model: BaseChatModel,**kwargs):
+    config = AGENT_CONFIG | kwargs
+    config["model"] = model
+    return create_agent(**config)
