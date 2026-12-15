@@ -90,11 +90,19 @@ Está previsto servir el sistema como aplicación y exponer algunas de sus herra
 
 ```
 src/investigador/
-    adapters/     clientes de servicios externos y factoría de LLMs
-    graphs/       grafo de orquestación
-    interfaces/   CLI
-    models/       estados del grafo y esquemas de datos
-    prompts/      prompts del sistema
-    services/     lógica de cada etapa
+    adapters/       clientes de servicios externos y factoría de LLMs
+        deprecated/   clientes descartados (GDELT, Wikimedia, extractor de info)
+    graphs/         un paquete por grafo, cada uno con su definición y sus nodos
+        main/
+            graph.py    grafo principal (main_graph)
+            nodes.py    nodos del grafo principal (validate_input)
+        corpus/
+            graph.py    subgrafo CorpusGraph (corpus_graph)
+            nodes.py    nodos del subgrafo (basic_data_agent)
+    interfaces/     CLI
+    models/         estados del grafo y esquemas de datos
+    prompts/        prompts del sistema
+    services/       lógica de cada etapa
+    tools/          herramientas de los agentes (Wikipedia)
 tests/
 ```

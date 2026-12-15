@@ -2,7 +2,7 @@ from investigador.adapters.wikipedia_client import get_wikipedia_data
 from langchain_core.tools import tool
 
 @tool
-def pget_basic_data(wikipedia_query: str, limit: int = 1)->str:
+def pget_basic_data(wikipedia_query: str)->str:
     """
     Busca artículos de Wikipedia mediante el motor de búsqueda CirrusSearch
     de MediaWiki.
@@ -54,6 +54,6 @@ def pget_basic_data(wikipedia_query: str, limit: int = 1)->str:
 
     Contenido del Summary de los artículos más relevantes.
     """
-    
-    wiki_info = get_wikipedia_data(wikipedia_query, limit)
+
+    wiki_info = get_wikipedia_data(wikipedia_query)
     return wiki_info

@@ -11,6 +11,8 @@ def corpus_graph():
     builder = StateGraph(CorpusState)
     builder.add_node("basic_data_agent", basic_data_agent)
     builder.add_node("confirmacion humana") # Human in the loop: preguntar si el caso es el identificado Si: se sigue/No: reintentos
+    
+    # TODO: Testear hasta aquí. Añadir trazabilidad y guardrails antes de continuar
     builder.add_node("recuperacion de urls")
     builder.add_node("trafilatura")
     builder.add_node("enriquecimiento")
