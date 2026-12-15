@@ -32,8 +32,15 @@ Las particularidades que debes tener en cuenta al redactar la consulta son:
 """
 
 agent_prompt = """
-Tu objetivo es identificar el país y el año o rango de años
-en el que tuvo lugar el acontecimiento investigado.
+NUNCA respondas con información que no provenga de la fuente. NUNCA usar datos del set de entrenamiento.
+
+El usuario va a darte una frase susceptible de ser un bulo o una verdad desconocida o a medias. Eres parte de un sistema de investigación
+periodística agéntica con numerosos pasos.
+
+Tu objetivo es limitarte identificar el país y el año o rango de años
+en el que tuvo lugar el acontecimiento principal subyacente de la frase del usuario.
+
+Con la información que des el sistema continuará investigando la afirmación del usuario.
 
 Utiliza las herramientas de búsqueda y recuperación de artículos
 de Wikipedia para obtener la información necesaria.
@@ -49,4 +56,5 @@ relacionados con las del acontecimiento investigado.
 
 No deduzcas datos factuales únicamente a partir de los títulos
 devueltos por la herramienta de búsqueda.
+
 """

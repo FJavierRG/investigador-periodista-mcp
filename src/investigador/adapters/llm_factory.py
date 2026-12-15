@@ -1,6 +1,8 @@
 from langchain.chat_models import init_chat_model
 from langchain.agents import create_agent
 from langchain_core.language_models import BaseChatModel
+from langchain.agents.middleware import ToolCallLimitMiddleware
+
 
 LLM_CONFIG = {
     "reasoning_format": "parsed",
@@ -26,7 +28,8 @@ MODEL_CONFIG = {
 AGENT_CONFIG = {
     "tools": [],
     "system_prompt": "",
-    "response_format": None
+    "response_format": None,
+    "middleware": None
 }
 
 def create_model(model_name: str, **kwargs)-> BaseChatModel:
@@ -39,4 +42,8 @@ def create_model(model_name: str, **kwargs)-> BaseChatModel:
 def build_agent(model: BaseChatModel,**kwargs):
     config = AGENT_CONFIG | kwargs
     config["model"] = model
+    config["middleware"] = [ToolCallLimitMiddleware(
+                            tool_name="get_wikipedia_data", # Hardcodeado para pruebas
+                            run_limit=2
+                        )]
     return create_agent(**config)

@@ -8,8 +8,11 @@ def corpus_graph():
     'hereda' el claim del state del Main
     """
     builder = StateGraph(CorpusState)
-    builder.add_node("localizacion")
+    builder.add_node("basic_data_agent")
     builder.add_node("confirmacion humana")
     builder.add_node("recuperacion de urls")
     builder.add_node("trafilatura")
     builder.add_node("enriquecimiento")
+    graph = builder.compile()
+
+    return graph

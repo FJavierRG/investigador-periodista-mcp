@@ -9,12 +9,13 @@ logger = logging.getLogger(__name__)
 load_dotenv()
 WIKI_USER = os.getenv("WIKIPEDIA_USER_")
 
-def get_wikipedia_data(wikipedia_query: str, limit: int):
+def get_wikipedia_data(wikipedia_query: str):
     """
+    Hay que adaptar a que puedan pedirse 1 o más entradas. Por ahora hardcodeado a limit=1
     """
     wiki = wikipediaapi.Wikipedia(user_agent=f"{WIKI_USER}", language="es")
 
-    results = wiki.search(f"{wikipedia_query}", limit=limit
+    results = wiki.search(f"{wikipedia_query}", limit=1
                         )
     for title, page in results.pages.items():
         logger.info(f"Página encontrada: {title}: {page.search_meta.wordcount} words")
