@@ -8,14 +8,16 @@ class MainState:
 
 @dataclass
 class New:
-    url: str
-    body_id: int
-    enriched_body_id: int
+    corpus_id: int 
+    url: str | None
+    body_id: int | None
+    enriched_body_id: int | None
 
 @dataclass
 class CorpusState:
-    location: str
-    year: int
-    mc_query: str # Si se mete MC como tool este campo sobrará, lo haría el agente en tiempo de ejecución
-    corpus: list[New]
+    claim: str
+    corpus_id: int | None
+    location: str | None
+    year: int | None
+    corpus: list[New] | None
     # Puede que haga falta un corpus_id en el futuro para paralelizar la creación, enriquecimiento y posterior consulta del corpus

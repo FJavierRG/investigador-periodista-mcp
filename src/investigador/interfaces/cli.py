@@ -14,7 +14,7 @@ def cli_user_input():
     graph = graph_builder()
     user_input = input("¿Qué quiere investigar?: ")
     #pipeline(user_input)
-    graph.invoke({"claim": user_input, "corpus_id": 0, "cartography_id": 0})
+    graph.invoke({"claim": user_input})
 
 if __name__ == "__main__":
     cli_user_input()

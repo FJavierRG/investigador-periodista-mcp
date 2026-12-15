@@ -10,6 +10,8 @@ load_dotenv()
 WIKI_USER = os.getenv("WIKIPEDIA_USER_")
 
 def get_wikipedia_data(wikipedia_query: str):
+    """
+    """
     wiki = wikipediaapi.Wikipedia(user_agent=f"{WIKI_USER}", language="es")
 
     results = wiki.search(f"{wikipedia_query}", limit=1
