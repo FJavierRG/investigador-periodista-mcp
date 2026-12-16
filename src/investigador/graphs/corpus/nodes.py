@@ -1,34 +1,37 @@
-from investigador.models.states import MainState, New, CorpusState
-from investigador.tools.wikipedia import get_wikipedia_data
-from investigador.adapters.llm_factory import create_model, build_agent
+from investigador.models.states import MainState, New, CorpusState, AgentMessages
+from investigador.tools.wikipedia import get_basic_data
+from investigador.adapters.llm_factory import create_model
 from investigador.prompts.basic_data_prompt import agent_prompt
 
-def basic_data_agent(state: CorpusState):
+
+def basic_data_agent(state: AgentMessages):
     prompt = agent_prompt
-    tools = [get_wikipedia_data]
-    model = create_model("groq-gpt-oss-120b")
-    agent = build_agent(model = model, 
-                        system_prompt = prompt,
-                        tools = tools
-                        #Hardcodeado en Factory el ToolCallLimitMiddleware para pruebas a la Tool de Wikipedia
-                        )
+    tools = [get_basic_data]
+    model = create_model("groq-gpt-oss-20b")
+    model = model.bind_tools(tools)
+    """SEGUIR DESDE AQUÍ, INVESTIGAR POR QUÉ RESPONDE PIDIENDO UNA FRASE"""
+    user_claim = state.claim # Viene de CorpusState
+    history = state.messages # Viene de AgentMessages
 
-    user_claim = state.claim
+    print(f"LISTADO DE MENSAJES EN ESTADO: {state.messages}")
 
-    response = agent.invoke(
-        {"messages": [
-            {"role": "user", "content": user_claim}
+    first_message = False
+    if not history:
+        history = [{"role": "user", "content": user_claim}]
+        #first_message = True
+    response = model.invoke([
+            {"role": "system", "content": prompt},
+            *history
             ]
-        }
         )
-        
-
-    return response
+    response.pretty_print()
+    if first_message:
+        return {"messages": history + [response]} # response es un objeto AIMessage, al unirlo a la lista history sin [] peta
+    return {"messages": response}
 
 if __name__ == "__main__":
     state = CorpusState(
-        claim="El accidente de Urda fue culpa del gobierno"
+        claim="Ejemplo"
     )
     response = basic_data_agent(state)
-    for message in response["messages"]:
-        message.pretty_print()
+    response.pretty_print()

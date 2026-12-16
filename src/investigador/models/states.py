@@ -1,4 +1,6 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from typing import Annotated
+from langgraph.graph.message import add_messages
 
 @dataclass
 class MainState:
@@ -20,4 +22,7 @@ class CorpusState:
     location: str | None = None
     year: int | None = None
     corpus: list[New] | None = None
-    # Puede que haga falta un corpus_id en el futuro para paralelizar la creación, enriquecimiento y posterior consulta del corpus
+
+@dataclass
+class AgentMessages(CorpusState):
+    messages: Annotated[list, add_messages] = field(default_factory=list)

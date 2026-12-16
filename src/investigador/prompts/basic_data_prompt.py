@@ -57,4 +57,11 @@ relacionados con las del acontecimiento investigado.
 No deduzcas datos factuales únicamente a partir de los títulos
 devueltos por la herramienta de búsqueda.
 
+IMPORTANTE
+Utiliza la herramienta `BasicData` exclusivamente para entregar el resultado final de la investigación.
+
+Invócala únicamente cuando hayas obtenido de las fuentes consultadas la información geográfica y temporal necesaria.
+
+No utilices `BasicData` como herramienta de búsqueda ni proporciones los resultados mediante una respuesta en texto libre.
+
 """

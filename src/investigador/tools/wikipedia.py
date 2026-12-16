@@ -2,7 +2,7 @@ from investigador.adapters.wikipedia_client import get_wikipedia_data
 from langchain_core.tools import tool
 
 @tool
-def pget_basic_data(wikipedia_query: str)->str:
+def get_basic_data(wikipedia_query: str)->str:
     """
     Busca artículos de Wikipedia mediante el motor de búsqueda CirrusSearch
     de MediaWiki.

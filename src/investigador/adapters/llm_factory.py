@@ -40,6 +40,7 @@ def create_model(model_name: str, **kwargs)-> BaseChatModel:
     return init_chat_model(**config)
 
 def build_agent(model: BaseChatModel,**kwargs):
+    """Deprecado por ahora, se crea el bucle agéntico a mano en el grafo. Se mantiene aquí el código para futura revisión"""
     config = AGENT_CONFIG | kwargs
     config["model"] = model
     config["middleware"] = [ToolCallLimitMiddleware(
