@@ -6,17 +6,18 @@ La cartografía no determina qué es verdad ni detecta bulos. Recoge lo que se h
 
 ## Estado
 
-Proyecto en desarrollo temprano (estimación: en torno al 25 % implementado). La arquitectura y las interfaces cambiarán.
+Proyecto en desarrollo temprano (estimación: en torno al 30 % implementado). La arquitectura y las interfaces cambiarán.
 
-Implementado como piezas sueltas:
+Implementado:
 - Validación de la afirmación del usuario.
 - Cliente de Media Cloud con reintentos y control de límite de peticiones.
 - Extracción del contenido de las noticias.
 - Extracción estructurada de afirmaciones por noticia (fuente, tipo de atribución, certeza, entidades).
 - Consulta del corpus enriquecido sobre SQLite.
-- Esbozo del grafo principal (de momento solo la validación).
+- Grafo principal: validación y entrada a CorpusGraph.
+- CorpusGraph: primera versión del subgrafo de datos básicos (país y rango de años del acontecimiento, vía Wikipedia).
 
-Pendiente: los dos subgrafos, el procesamiento concurrente, la persistencia y los criterios de finalización de los agentes.
+Pendiente: el resto de CorpusGraph, ResearchGraph, el procesamiento concurrente, la persistencia y los criterios de finalización de los agentes.
 
 ## Arquitectura
 
@@ -40,13 +41,16 @@ flowchart LR
 
 ### CorpusGraph
 
-Un agente construye y reformula consultas a Media Cloud. Mientras recupera URLs, un pipeline concurrente extrae y enriquece las noticias.
+Un agente localiza el acontecimiento (país y rango de años) con Wikipedia y deja esos datos en el estado del corpus. Otro construye y reformula consultas a Media Cloud. Mientras recupera URLs, un pipeline concurrente extrae y enriquece las noticias.
 
 ```mermaid
 flowchart TD
-    S([START]) --> A[Agente de recuperación]
+    S([START]) --> B[Datos básicos]
+    B <--> W[ToolNode]
+    W -.- HW["Wikipedia<br/>país y rango de años"]
+    B --> A[Agente de recuperación]
     A <--> T[ToolNode]
-    T -.- H["Localización temporal y espacial<br/>Consultas a Media Cloud"]
+    T -.- H["Consultas a Media Cloud"]
     A -->|batches de URLs| Q[Cola de procesamiento]
     Q --> X[Extracción con Trafilatura]
     X --> N1[Análisis semántico]
@@ -91,14 +95,14 @@ Está previsto servir el sistema como aplicación y exponer algunas de sus herra
 ```
 src/investigador/
     adapters/       clientes de servicios externos y factoría de LLMs
-        deprecated/   clientes descartados (GDELT, Wikimedia, extractor de info)
     graphs/         un paquete por grafo, cada uno con su definición y sus nodos
         main/
-            graph.py    grafo principal (main_graph)
-            nodes.py    nodos del grafo principal (validate_input)
+            graph.py              grafo principal
+            nodes.py              validación de la afirmación
         corpus/
-            graph.py    subgrafo CorpusGraph (corpus_graph)
-            nodes.py    nodos del subgrafo (basic_data_agent)
+            main_graph.py         CorpusGraph
+            basic_data_graph.py   subgrafo de datos básicos
+            nodes.py              agente de datos básicos
     interfaces/     CLI
     models/         estados del grafo y esquemas de datos
     prompts/        prompts del sistema
