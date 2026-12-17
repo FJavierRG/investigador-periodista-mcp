@@ -1,5 +1,5 @@
 from investigador.models.states import MainState, New, CorpusState
-from investigador.graphs.corpus.graph import corpus_graph
+from investigador.graphs.corpus.main_graph import corpus_graph
 from investigador.graphs.main.nodes import validate_input
 from langgraph.graph import START, END, StateGraph
 import logging

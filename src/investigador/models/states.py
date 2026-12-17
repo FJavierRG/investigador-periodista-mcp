@@ -20,7 +20,8 @@ class CorpusState:
     claim: str
     corpus_id: int | None = None
     location: str | None = None
-    year: int | None = None
+    start_year: int | None = None
+    end_year: int | None = None
     corpus: list[New] | None = None
 
 @dataclass

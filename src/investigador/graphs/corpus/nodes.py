@@ -2,11 +2,14 @@ from investigador.models.states import MainState, New, CorpusState, AgentMessage
 from investigador.tools.wikipedia import get_basic_data
 from investigador.adapters.llm_factory import create_model
 from investigador.prompts.basic_data_prompt import agent_prompt
+from investigador.models.wikipedia import BasicData
+from rich import print
+
 
 
 def basic_data_agent(state: AgentMessages):
     prompt = agent_prompt
-    tools = [get_basic_data]
+    tools = [get_basic_data, BasicData]
     model = create_model("groq-gpt-oss-20b")
     model = model.bind_tools(tools)
     """SEGUIR DESDE AQUÍ, INVESTIGAR POR QUÉ RESPONDE PIDIENDO UNA FRASE"""
@@ -18,7 +21,7 @@ def basic_data_agent(state: AgentMessages):
     first_message = False
     if not history:
         history = [{"role": "user", "content": user_claim}]
-        #first_message = True
+        first_message = True
     response = model.invoke([
             {"role": "system", "content": prompt},
             *history

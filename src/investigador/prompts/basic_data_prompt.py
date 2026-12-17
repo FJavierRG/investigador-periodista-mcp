@@ -58,7 +58,8 @@ No deduzcas datos factuales únicamente a partir de los títulos
 devueltos por la herramienta de búsqueda.
 
 IMPORTANTE
-Utiliza la herramienta `BasicData` exclusivamente para entregar el resultado final de la investigación.
+Utiliza la herramienta get_basic_data para buscar información.
+Utiliza la herramienta `BasicData` exclusivamente para entregar el resultado final de la investigación. BasicData es un esquema de datos.
 
 Invócala únicamente cuando hayas obtenido de las fuentes consultadas la información geográfica y temporal necesaria.
 

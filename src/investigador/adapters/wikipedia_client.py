@@ -20,7 +20,8 @@ def get_wikipedia_data(wikipedia_query: str):
     for title, page in results.pages.items():
         logger.info(f"Página encontrada: {title}: {page.search_meta.wordcount} words")
         titulo = title
-
+    if not title:
+        return "No se ha podido extraer artículo de Wikipedia"
     content = wiki.page(titulo)
     summary = content.summary
     logger.info(f"Contenido de la página: {summary[:100]}")

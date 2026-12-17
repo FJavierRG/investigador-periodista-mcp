@@ -26,4 +26,5 @@ if __name__ == "__main__":
     claim = "El ataque a las torres gemelas fue del gobierno"
     state = MainState(claim=claim)
     graph = corpus_graph()
-    graph.invoke(state)
+    response = graph.invoke(state)
+    print(response)
