@@ -56,4 +56,6 @@ def get_basic_data(wikipedia_query: str)->str:
     """
 
     wiki_info = get_wikipedia_data(wikipedia_query)
+    # A futuro añadir otros proveedores para cubrir más espectro de informaciones
+    
     return wiki_info

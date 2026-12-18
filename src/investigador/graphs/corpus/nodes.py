@@ -30,7 +30,7 @@ def basic_data_agent(state: AgentMessages):
         history = [{"role": "user", "content": user_claim}]
         first_message = True
     try:
-        response = model.invoke([
+        response = model.invoke([ # Invoke ya incorpora reintentos
                 {"role": "system", "content": prompt},
                 *history
                 ]
